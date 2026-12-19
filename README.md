@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey there! I'm Devansh Kumar Yaduvanshi, a developer passionate about Artificial Intelligence, Machine Learning, and building practical software that solves real-world problems.<br>- 🚀 Building AI-powered applications and intelligent automation tools.<br>- 🧠 Exploring Machine Learning, Generative AI, and Computer Vision.<br>- 🐍 Working with Python, APIs, and data-driven technologies.<br>- 📊 Interested in predictive analytics and model explainability.<br>- 🤝 Open to collaborating on innovative AI and open-source projects.<br>- 🌱 Always learning, experimenting, and improving my craft.<br>I believe the best way to learn is to build.
+Hey there! I'm Devansh Kumar Yaduvanshi, a developer passionate about Artificial Intelligence, Machine Learning, and building practical software that solves real-world problems.<br>-  Building AI-powered applications and intelligent automation tools.<br>-  Exploring Machine Learning, Generative AI, and Computer Vision.<br>-  Working with Python, APIs, and data-driven technologies.<br>-  Interested in predictive analytics and model explainability.<br>-  Open to collaborating on innovative AI and open-source projects.<br>-  Always learning, experimenting, and improving my craft.<br>I believe the best way to learn is to build.
 
 
 ## 🌐 Socials:
